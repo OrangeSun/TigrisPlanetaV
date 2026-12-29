@@ -1,5 +1,5 @@
 # 虎卫五 · 官方网站（横屏分屏版）
-
+https://orangesun.github.io/TigrisPlanetaV
 纯静态单页站点，零依赖、零构建，可直接托管在 GitHub Pages。
 
 - 五个横屏分镜：首页 / 世界观 / 剧情节选 / 玩法 / 下载
