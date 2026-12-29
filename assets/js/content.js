@@ -15,7 +15,7 @@ window.SITE = {
   /* 夸克网盘链接：留空 = 页面上显示「链接即将开放」且按钮不可跳转
      填好后会自动变为可点击。例：'https://pan.quark.cn/s/xxxxxxxx' */
   download: {
-    quark: ''
+    quark: 'https://pan.quark.cn/s/1a63249853ce?pwd=YjLx'
   },
 
   /* 游戏截图（玩法模块）。
