@@ -404,6 +404,18 @@ html[lang="en"] .title-sub{letter-spacing:.3em}
 .legal-pop p + p{margin-top:8px}
 .legal-pop p.legal-pop-title{font-family:var(--mono);font-size:8.5px;letter-spacing:.24em;color:rgba(159,246,213,.7);margin-bottom:12px}
 
+/* 声明里的高亮块：文案用 ==…== 标记，脚本渲染成 mark.hl。
+   取站点薄荷色作底与字，和页脚 HUD 的强调色同源。 */
+.hl{
+  background:rgba(159,246,213,.16);
+  color:#d9fff0;
+  padding:.06em .28em;
+  border-radius:2px;
+  box-shadow:inset 0 -1px 0 rgba(159,246,213,.38);
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
+
 /* ---------- 内容预警 ---------- */
 .warning{
   position:fixed;inset:0;z-index:1000;display:grid;place-items:center;

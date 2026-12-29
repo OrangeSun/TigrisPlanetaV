@@ -47,6 +47,20 @@
     }, obj);
   }
 
+  // 声明文案用 ==…== 标记高亮块，与 v1.3/项目简介.md 原稿写法一致。
+  // 先转义再插 <mark>，避免文案里的 & < > 破坏结构；无标记的走 textContent，零开销。
+  function escapeHtml(str) {
+    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  function setRichText(el, value) {
+    if (value.indexOf('==') < 0) {
+      el.textContent = value;
+      return;
+    }
+    el.innerHTML = escapeHtml(value).replace(/==([^=]+)==/g, '<mark class="hl">$1</mark>');
+  }
+
   function applyLang(lang) {
     if (SUPPORTED.indexOf(lang) < 0) lang = 'zh';
     currentLang = lang;
@@ -58,7 +72,7 @@
       var key = el.getAttribute('data-i18n');
       var value = resolve(dict, key);
       if (value === undefined) value = resolve(COPY.zh || {}, key);
-      if (typeof value === 'string') el.textContent = value;
+      if (typeof value === 'string') setRichText(el, value);
     });
 
     if (dict.meta) {

@@ -28,7 +28,24 @@ window.SITE = {
        // caption 也可以直接写一个字符串，三种语言共用
      }
   */
-  screenshots: [],
+  screenshots: [
+    {
+      src: 'assets/img/shot-01.webp',
+      alt: '虎卫五 V0.1 标题界面，New Game / Load / Gallery / Exit 菜单'
+    },
+    {
+      src: 'assets/img/shot-02.webp',
+      alt: '序章剧情画面，角色宣告与人类舰队开战'
+    },
+    {
+      src: 'assets/img/shot-03.webp',
+      alt: '序章剧情画面，虎人从护栏边伸手营救'
+    },
+    {
+      src: 'assets/img/shot-04.webp',
+      alt: '战斗画面，机甲与宇航员在警戒范围中对峙'
+    }
+  ],
 
   /* LOGO 图片路径：留空 = 显示占位框。例：'assets/img/logo.svg' */
   logo: ''
@@ -106,24 +123,23 @@ window.COPY = {
 
     legal: {
       notice: '声明',
-      noticeTitle: '开发声明',
-      n1: '本游戏使用 Godot Engine（MIT License）开发。',
-      n2: '游戏玩法、流程逻辑由作者设计，GDScript 脚本由 AI 辅助生成，经作者人工修改、调试。',
-      n3: '关键 CG 为作者手绘原创；次要场景背景为 AI 辅助生成。',
+      noticeTitle: '声明',
+      n1: '本游戏使用 Godot Engine 开发。',
+      n2: 'AI 声明披露：GDScript 脚本、代码美术、次要场景美术等是经作者调试的==AI 生成==，主要场景 CG 为 AI 辅助绘画。',
+      n3: '游戏世界观及剧情、角色形象以及角色内核设计、游戏主要玩法与流程逻辑由==作者本人创作==。游戏音乐参考自公共领域经典民族乐，由作者改编。',
       copy: '版权声明',
       copyTitle: '版权声明',
       c1: '角色、剧本、手绘美术著作权归作者本人所有。',
-      c2: '允许个人非盈利二创，禁止未经许可私自开团、售卖、摊费回本、任何形式商用。',
-      c3: '若需要小规模二创开团、商用授权，请私信作者单独申请。'
+      c2: '允许个人非盈利二创，禁止==未经许可==私自任何形式商用；若需要商用授权，请联络作者邮箱。'
     },
 
     warning: {
       label: 'CONTENT WARNING',
       title: '内容预警',
-      t1: '本作品为架空科幻故事，包含星际战争、文明冲突、大屠杀、文明覆灭相关沉重悲剧叙事，剧情基调压抑，部分情节容易带来心理冲击。',
-      t2: '所有文明、势力、事件完全虚构，和现实世界、历史、国家无关，不代表现实立场。',
-      t3: '本作无专门感情线，主要人物中包含女性，角色设定包含多元性取向：部分 NPC 为异性恋；作品不含低俗、不雅内容，请根据自身喜好选择体验。',
-      t4: '建议 16 周岁以上体验；未成年人请监护人充分评估后陪同体验，心理承受能力弱、容易 PTSD 的人群谨慎游玩。',
+      t1: '本作品为架空科幻故事，包含==战争、大规模伤亡、文明覆灭，革命，牺牲==等相关沉重悲剧叙事，部分情节容易带来心理冲击。作品内部分角色观点，立场，极端行为等是角色剧情塑造，与==作者本人立场与价值观无关==。',
+      t2: '所有文明、势力、事件==完全虚构==，和现实世界、历史、国家无关，不代表现实立场。',
+      t3: '本作主要人物中包含==女性人类及女性 Furry 角色==，部分角色为==异性恋==，无多角色攻略玩法；作品==不含低俗内容==，部分服饰取材于==清代传统服饰==，请根据自身喜好选择体验。',
+      t4: '建议==16 周岁以上==体验；未成年人请监护人充分评估后陪同体验，心理承受能力弱、PTSD 的人群谨慎游玩。',
       accept: '我已了解，继续'
     },
 
@@ -196,24 +212,23 @@ window.COPY = {
 
     legal: {
       notice: 'Notice',
-      noticeTitle: 'Development Notice',
-      n1: 'This game is developed with Godot Engine (MIT License).',
-      n2: 'Gameplay and flow logic are designed by the author. GDScript was generated with AI assistance, then manually revised and debugged by the author.',
-      n3: 'Key CG illustrations are hand-drawn originals by the author; secondary background scenes are AI-assisted.',
+      noticeTitle: 'Notice',
+      n1: 'This game is developed with Godot Engine.',
+      n2: 'AI disclosure: GDScript, code art and secondary scene art are ==AI-generated== and revised by the author; key scene CG is AI-assisted painting.',
+      n3: 'Worldbuilding and story, character designs and core character concepts, main gameplay and flow logic are ==created by the author==. Music is adapted by the author from public-domain traditional pieces.',
       copy: 'Copyright',
       copyTitle: 'Copyright Notice',
       c1: 'Copyright in the characters, script and hand-drawn artwork belongs to the author.',
-      c2: 'Personal, non-commercial fan works are permitted. Unauthorised group orders, sales, cost-recovery pooling or any form of commercial use are prohibited.',
-      c3: 'For small-scale fan group orders or commercial licensing, please contact the author directly.'
+      c2: 'Personal, non-commercial fan works are permitted. Any form of commercial use without ==prior permission== is prohibited; for commercial licensing, please contact the author by email.'
     },
 
     warning: {
       label: 'CONTENT WARNING',
       title: 'Content Warning',
-      t1: 'This is a fictional sci-fi story. It deals with interstellar war, conflict between civilisations, massacre and the fall of civilisations, and its tone is heavy. Some scenes may be distressing.',
-      t2: 'All civilisations, factions and events are entirely fictional. They bear no relation to the real world, its history or any nation, and do not represent any real-world position.',
-      t3: 'This work has no dedicated romance route. The main cast includes women, and characters have diverse sexual orientations; some NPCs are heterosexual. It contains no obscene or indecent content. Please decide for yourself whether to play.',
-      t4: 'Recommended for ages 16 and over. Minors should play only after a guardian has fully assessed the work and with the guardian present. Those with low psychological resilience or a tendency toward PTSD are advised to proceed with caution.',
+      t1: 'This is a fictional sci-fi story. It contains heavy tragedy involving ==war, mass casualties, the fall of civilisations, revolution and sacrifice==, and some scenes may be psychologically distressing. The views, stances and extreme behaviour of some characters are part of the drama and have ==nothing to do with the author’s own position or values==.',
+      t2: 'All civilisations, factions and events are ==entirely fictional==, unrelated to the real world, its history or any nation, and do not represent any real-world position.',
+      t3: 'The main cast includes ==female human and female furry characters==, some of whom are ==heterosexual==; there is no multi-character romance system. The work ==contains no indecent content==; some costumes draw on ==traditional Qing-dynasty dress==. Please decide for yourself whether to play.',
+      t4: 'Recommended for ages ==16 and over==. Minors should play only after a guardian has fully assessed the work and with the guardian present. Those with low psychological resilience or a tendency toward PTSD are advised to proceed with caution.',
       accept: 'I understand, continue'
     },
 
@@ -287,23 +302,22 @@ window.COPY = {
     legal: {
       notice: '表記',
       noticeTitle: '開発について',
-      n1: '本作は Godot Engine（MIT License）で開発されています。',
-      n2: 'ゲームプレイと進行ロジックは作者が設計し、GDScript は AI の支援を受けて生成したうえで、作者が手作業で修正・デバッグしています。',
-      n3: '主要な CG は作者による手描きのオリジナル、副次的な背景は AI 支援によるものです。',
+      n1: '本作は Godot Engine で開発されています。',
+      n2: 'AI 開示：GDScript、コードアート、副次的な背景美術などは作者が調整した==AI 生成==で、主要なシーン CG は AI 支援による描画です。',
+      n3: '世界観とシナリオ、キャラクター造形およびキャラクターの核となる設計、本作の主要なゲームプレイと進行ロジックは==作者本人が創作==しました。音楽はパブリックドメインの民族音楽を作者が編曲したものです。',
       copy: '著作権',
       copyTitle: '著作権について',
       c1: 'キャラクター、シナリオ、手描き美術の著作権は作者本人に帰属します。',
-      c2: '個人による非営利の二次創作は許可されます。無断での共同購入（開団）、販売、費用回収、あらゆる形態の商用利用は禁止します。',
-      c3: '小規模な二次創作の共同購入や商用ライセンスについては、作者に直接ご相談ください。'
+      c2: '個人による非営利の二次創作は許可されます。==無断での==あらゆる形態の商用利用は禁止します。商用ライセンスについては作者までご連絡ください。'
     },
 
     warning: {
       label: 'CONTENT WARNING',
       title: 'コンテンツ警告',
-      t1: '本作は架空の SF 物語です。星間戦争、文明の衝突、大虐殺、文明の滅亡といった重い悲劇を扱い、作風は陰鬱です。一部の描写は心理的な負担となる可能性があります。',
-      t2: '作中に登場する文明・勢力・出来事はすべて架空のもので、現実世界・歴史・国家とは一切関係なく、現実の立場を代表するものではありません。',
-      t3: '本作に専用の恋愛ルートはありません。主要人物には女性が含まれ、登場人物の性的指向は多様です（一部の NPC は異性愛者です）。低俗・卑猥な内容は含みません。ご自身の判断で体験してください。',
-      t4: '16 歳以上でのプレイを推奨します。未成年者は保護者が十分に評価したうえで同伴してください。精神的に負担を感じやすい方、PTSD の傾向がある方は慎重にご判断ください。',
+      t1: '本作は架空の SF 物語であり、==戦争、大量死、文明の滅亡、革命、犠牲==といった重い悲劇を扱うため、一部の描写は心理的な負担となる可能性があります。作中一部のキャラクターの意見・立場・過激な行動は物語上の造形であり、==作者本人の立場や価値観とは関係ありません==。',
+      t2: '登場する文明・勢力・出来事は==すべて架空==であり、現実世界・歴史・国家とは無関係で、現実の立場を代表するものではありません。',
+      t3: '主要人物には==女性の人間および女性の Furry キャラクター==が含まれ、一部は==異性愛者==です。複数キャラクターの攻略要素はありません。==低俗な内容は含みません==。一部の衣装は==清代の伝統服飾==を参考にしています。ご自身の好みに合わせてお選びください。',
+      t4: '==16 歳以上==でのプレイを推奨します。未成年者は保護者が十分に評価したうえで同伴してください。精神的に負担を感じやすい方、PTSD の傾向がある方は慎重にご判断ください。',
       accept: '理解して続ける'
     },
 
